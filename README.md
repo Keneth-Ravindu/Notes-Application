@@ -1,4 +1,4 @@
-📝 Notes Application
+<h1>📝 Notes Application</h1>
 
 <img width="1072" height="620" alt="Notes App" src="https://github.com/user-attachments/assets/a97f563b-6692-4afc-bc88-f4a453e38dd4" />
 
